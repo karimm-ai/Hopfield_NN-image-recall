@@ -25,7 +25,7 @@ The network is then allowed to evolve for **10 asynchronous update iterations**,
 
 ---
 
-## Part 3 — Severe Noise Recovery
+## Severe Noise Recovery
 
 The same experiment is repeated with **392 flipped pixels**, corresponding to **50% of the image**.
 
