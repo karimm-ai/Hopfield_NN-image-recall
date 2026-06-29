@@ -11,7 +11,7 @@ Fashion MNIST: https://www.kaggle.com/datasets/zalando-research/fashionmnist
 
 ## Hopfield Neural Network
 
-* Using the `neurodynex3` Python library, the network is implemented to memorize a subset of the **Fashion-MNIST** dataset and recover original images from noisy inputs
+* Using the [neurodynex3](https://neuronaldynamics-exercises.readthedocs.io/en/latest/modules/neurodynex3.html) Python library, the network is implemented to memorize a subset of the **Fashion-MNIST** dataset and recover original images from noisy inputs
 * Total neurons in the network: **784**
 * The theoretical storage capacity of a classical Hopfield Network is approximately **0.138N**, thus a network with 784 neurons can reliably store around **109 patterns**. Accordingly, **109 randomly selected images** were stored in the network.
 
